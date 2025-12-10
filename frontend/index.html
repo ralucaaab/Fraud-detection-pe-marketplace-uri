@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fraud Detection – Marketplace</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Fraud Detection on Online Marketplaces</h1>
+        <p class="subtitle">
+            A simple machine learning project that estimates the fraud risk of a transaction.
+        </p>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="predict.html">Try the detector</a>
+            <a href="about.html">About the project</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>What does this project do?</h2>
+            <p>
+                This web application simulates a fraud detection system for an online marketplace.
+                Based on several details about a transaction (price, category, seller rating, account age, number of reports, etc.),
+                a machine learning model estimates the probability that the transaction is fraudulent.
+            </p>
+        </section>
+
+        <section>
+            <h2>How can you use it?</h2>
+            <ol>
+                <li>Go to the <a href="predict.html">prediction page</a>.</li>
+                <li>Fill in the form with the transaction details.</li>
+                <li>Press <strong>Check fraud</strong>.</li>
+                <li>The system will display a fraud probability (0–100%) and a risk level.</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Technologies used</h2>
+            <ul>
+                <li><strong>Python</strong> – data processing and machine learning</li>
+                <li><strong>scikit-learn</strong> – Random Forest classification model</li>
+                <li><strong>Flask</strong> – backend API that serves the model</li>
+                <li><strong>HTML, CSS, JavaScript</strong> – user interface</li>
+            </ul>
+        </section>
+
+        <section class="cta">
+            <h2>Ready to test a transaction?</h2>
+            <a class="button" href="predict.html">Try the fraud detector</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Fraud Detection – Marketplace · Machine Learning Project</p>
+    </footer>
+</body>
+</html>
