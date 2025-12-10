@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About – Fraud Detection</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>About the Fraud Detection Project</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="predict.html">Try the detector</a>
+            <a href="about.html">About the project</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Project description</h2>
+            <p>
+                The goal of this project is to build a simplified fraud detection system for transactions
+                on an online marketplace. The system receives information about a transaction and predicts
+                whether it is more likely to be <strong>legitimate</strong> or <strong>fraudulent</strong>.
+            </p>
+        </section>
+
+        <section>
+            <h2>Dataset and features</h2>
+            <p>
+                The model was trained on a synthetic dataset that contains simulated marketplace transactions.
+                Each row in the dataset represents one transaction, described by the following features:
+            </p>
+            <ul>
+                <li><strong>price</strong> – product price</li>
+                <li><strong>category</strong> – product category (electronics, home, fashion, etc.)</li>
+                <li><strong>seller_rating</strong> – seller rating between 0 and 5</li>
+                <li><strong>account_age_days</strong> – age of the seller account (in days)</li>
+                <li><strong>num_past_transactions</strong> – number of past completed transactions</li>
+                <li><strong>num_reports</strong> – number of reports received from other users</li>
+                <li><strong>shipping_country</strong> and <strong>billing_country</strong> – countries used for shipping and billing</li>
+                <li><strong>payment_method</strong> – card, cash, crypto, transfer</li>
+                <li><strong>is_fraud</strong> – label: 0 (legit), 1 (fraud)</li>
+            </ul>
+            <p>
+                Categorical variables (such as category, countries and payment method) are transformed into numerical
+                form using <em>one-hot encoding</em> before training the model.
+            </p>
+        </section>
+
+        <section>
+            <h2>Machine learning model</h2>
+            <p>
+                The model used for classification is a <strong>Random Forest Classifier</strong> from the
+                <code>scikit-learn</code> library. It is an ensemble model based on multiple decision trees, which
+                makes it robust and suitable for tabular data.
+            </p>
+            <p>
+                The dataset is split into a training set and a test set using an 80/20 split. The model is trained on
+                the training set and evaluated on the test set.
+            </p>
+            <p>
+                On the test set, the model obtained an accuracy of approximately
+                <strong>95–96%</strong>, with good performance on both legitimate and fraudulent transactions:
+            </p>
+            <ul>
+                <li><strong>Accuracy</strong>: ~0.95</li>
+                <li><strong>Metrics used</strong>: accuracy, precision, recall, f1-score, confusion matrix</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>System architecture</h2>
+            <ul>
+                <li><strong>Training (offline)</strong>: the script <code>train.py</code> loads the CSV file,
+                    performs preprocessing, trains the Random Forest model and saves it as
+                    <code>model_fraud.pkl</code> together with the list of features
+                    (<code>model_features.pkl</code>).</li>
+                <li><strong>Backend</strong>: <code>app.py</code> (Flask) loads the trained model and exposes a
+                    <code>/predict</code> endpoint that receives JSON data and returns a fraud probability.</li>
+                <li><strong>Frontend</strong>: HTML, CSS and JavaScript provide a form where the user can enter
+                    transaction details. The data is sent to the backend, and the predicted probability of fraud is
+                    displayed on the page.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>How to interpret the result?</h2>
+            <p>
+                After you fill in the form on the prediction page, the system returns a fraud probability between
+                0 and 100%. For better interpretation, the application also shows a simple risk level:
+            </p>
+            <ul>
+                <li><strong>0–40%</strong>: Low risk – the transaction is likely legitimate.</li>
+                <li><strong>40–70%</strong>: Medium risk – some signals suggest possible fraud.</li>
+                <li><strong>70–100%</strong>: High risk – the transaction is suspicious and should be checked.</li>
+            </ul>
+            <p>
+                This is only a simplified educational model and should not be used in real financial systems.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Fraud Detection – Marketplace · Machine Learning Project</p>
+    </footer>
+</body>
+</html>
