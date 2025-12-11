@@ -119,7 +119,7 @@ Running on http://127.0.0.1:5000
 Rularea frontend-ului
 Frontend-ul este complet static – NU are nevoie de server.
 
-▶Pași:
+Pași:
 1) Deschide manual în browser:
 frontend/index.html
 
@@ -132,7 +132,7 @@ Funcționalități JavaScript (Client-Side)
 
 Proiectul include funcționalități suplimentare în partea de JavaScript, pentru a demonstra logică independentă de backend.
 
-✔ 1. Istoric al predicțiilor
+1. Istoric al predicțiilor
 
 La fiecare predicție, se adaugă un rând într-un tabel:
 
@@ -176,7 +176,7 @@ Iar la prezentare poți spune:
 
 ❝ Am implementat și o analiză client-side pentru a simula un al doilea nivel de verificare, independent de ML. ❞
 
-✔ 3. Card de rezultat dinamic
+3. Card de rezultat dinamic
 
 Culori diferite pentru risc (verde / galben / roșu)
 
