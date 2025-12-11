@@ -2,85 +2,139 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Fraud Detection – Marketplace</title>
+    <title>Fraud Detection – Check transaction</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>Fraud Detection – Marketplace</h1>
+    <header>
+        <h1>Fraud Detection – Marketplace</h1>
+        <p class="subtitle">
+            Enter the transaction details and the model will estimate the fraud probability and risk level.
+        </p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="predict.html"><strong>Try the detector</strong></a>
+            <a href="about.html">About the project</a>
+        </nav>
+    </header>
 
-    <form id="fraud-form">
-        <label>
-            Price:
-            <input type="number" id="price" step="0.01" required>
-        </label>
-        <br>
+    <main>
+        <!-- Intro / helper text -->
+        <section>
+            <h2>Transaction details</h2>
+            <p>
+                Fill in the fields below with information about a hypothetical marketplace transaction.
+                The machine learning model will score it and return a fraud probability between 0 and 100%.
+            </p>
+        </section>
 
-        <label>
-            Category:
-            <select id="category">
-                <option value="electronics">Electronics</option>
-                <option value="home">Home</option>
-                <option value="fashion">Fashion</option>
-                <option value="beauty">Beauty</option>
-                <option value="sports">Sports</option>
-                <option value="toys">Toys</option>
-                <option value="books">Books</option>
-                <option value="auto">Auto</option>
-            </select>
-        </label>
-        <br>
+        <!-- Form card -->
+        <section>
+            <h2>Fill in the form</h2>
 
-        <label>
-            Seller rating (0–5):
-            <input type="number" id="seller_rating" min="0" max="5" step="0.1" required>
-        </label>
-        <br>
+            <form id="fraud-form">
+                <label>
+                    Price:
+                    <input type="number" id="price" step="0.01" required>
+                </label>
 
-        <label>
-            Account age (days):
-            <input type="number" id="account_age_days" min="0" required>
-        </label>
-        <br>
+                <label>
+                    Category:
+                    <select id="category">
+                        <option value="electronics">Electronics</option>
+                        <option value="home">Home</option>
+                        <option value="fashion">Fashion</option>
+                        <option value="beauty">Beauty</option>
+                        <option value="sports">Sports</option>
+                        <option value="toys">Toys</option>
+                        <option value="books">Books</option>
+                        <option value="auto">Auto</option>
+                    </select>
+                </label>
 
-        <label>
-            Number of past transactions:
-            <input type="number" id="num_past_transactions" min="0" required>
-        </label>
-        <br>
+                <label>
+                    Seller rating (0–5):
+                    <input type="number" id="seller_rating" min="0" max="5" step="0.1" required>
+                </label>
 
-        <label>
-            Number of reports:
-            <input type="number" id="num_reports" min="0" required>
-        </label>
-        <br>
+                <label>
+                    Account age (days):
+                    <input type="number" id="account_age_days" min="0" required>
+                </label>
 
-        <label>
-            Shipping country:
-            <input type="text" id="shipping_country" placeholder="RO, FR, DE..." required>
-        </label>
-        <br>
+                <label>
+                    Number of past transactions:
+                    <input type="number" id="num_past_transactions" min="0" required>
+                </label>
 
-        <label>
-            Billing country:
-            <input type="text" id="billing_country" placeholder="RO, FR, DE..." required>
-        </label>
-        <br>
+                <label>
+                    Number of reports:
+                    <input type="number" id="num_reports" min="0" required>
+                </label>
 
-        <label>
-            Payment method:
-            <select id="payment_method">
-                <option value="card">Card</option>
-                <option value="cash">Cash</option>
-                <option value="crypto">Crypto</option>
-                <option value="transfer">Transfer</option>
-            </select>
-        </label>
-        <br><br>
+                <label>
+                    Shipping country:
+                    <input type="text" id="shipping_country" placeholder="RO, FR, DE..." required>
+                </label>
 
-        <button type="submit">Check fraud</button>
-    </form>
+                <label>
+                    Billing country:
+                    <input type="text" id="billing_country" placeholder="RO, FR, DE..." required>
+                </label>
 
-    <h2 id="result"></h2>
+                <label>
+                    Payment method:
+                    <select id="payment_method">
+                        <option value="card">Card</option>
+                        <option value="cash">Cash</option>
+                        <option value="crypto">Crypto</option>
+                        <option value="transfer">Transfer</option>
+                    </select>
+                </label>
+
+                <button type="submit">Check fraud</button>
+            </form>
+        </section>
+
+                <!-- Result card -->
+        <section>
+            <h2>Prediction result</h2>
+            <div id="result-card" class="result-card hidden">
+                <h3>Prediction result</h3>
+                <p class="probability-text"></p>
+                <p class="risk-text"></p>
+                <p class="js-risk-text"></p>
+
+            </div>
+        </section>
+
+        <!-- History -->
+        <section>
+            <h2>Prediction history</h2>
+            <p>Last transactions you checked in this session:</p>
+            <table id="history-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Price</th>
+                        <th>Category</th>
+                        <th>Reports</th>
+                        <th>Probability</th>
+                        <th>Risk</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- rows added from JavaScript -->
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Fraud Detection – Marketplace · Machine Learning Project</p>
+    </footer>
 
     <script src="js/script.js"></script>
 </body>
