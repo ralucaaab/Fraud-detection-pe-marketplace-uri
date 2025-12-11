@@ -1,6 +1,4 @@
-/* ===========================
-   DESIGN TOKENS
-   =========================== */
+/*DESIGN TOKENS*/
 :root {
     --bg-body: #050816;
     --bg-elevated: #0f172a;
@@ -19,9 +17,7 @@
     --shadow-subtle: 0 10px 25px rgba(15, 23, 42, 0.5);
 }
 
-/* ===========================
-   BASE STYLING
-   =========================== */
+/*BASE STYLING*/
 *,
 *::before,
 *::after {
@@ -48,9 +44,7 @@ body {
     padding: 0 20px;
 }
 
-/* ===========================
-   HEADER / NAVBAR
-   =========================== */
+/*HEADER / NAVBAR*/
 .site-header {
     position: sticky;
     top: 0;
@@ -174,9 +168,7 @@ body {
     }
 }
 
-/* ===========================
-   HERO SECTION
-   =========================== */
+/*HERO SECTION*/
 .hero {
     padding: 60px 0 40px;
 }
@@ -337,9 +329,7 @@ body {
     }
 }
 
-/* ===========================
-   BUTTONS
-   =========================== */
+/*BUTTONS*/
 .button,
 button {
     display: inline-flex;
@@ -380,9 +370,7 @@ button:hover {
     box-shadow: 0 16px 35px rgba(37, 99, 235, 0.7);
 }
 
-/* ===========================
-   STATS SECTION
-   =========================== */
+/*STATS SECTION*/
 .stats {
     padding: 10px 0 30px;
 }
@@ -427,9 +415,7 @@ button:hover {
     }
 }
 
-/* ===========================
-   GENERIC SECTIONS
-   =========================== */
+/* GENERIC SECTIONS*/
 .section {
     padding: 10px 0 28px;
 }
@@ -488,9 +474,7 @@ button:hover {
     }
 }
 
-/* ===========================
-   HOW IT WORKS SECTION
-   =========================== */
+/* HOW IT WORKS SECTION*/
 .how-grid {
     display: grid;
     grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
@@ -573,9 +557,7 @@ code {
     }
 }
 
-/* ===========================
-   CTA SECTION
-   =========================== */
+/*CTA SECTION*/
 .cta {
     padding: 32px 0 40px;
 }
@@ -610,9 +592,7 @@ code {
     }
 }
 
-/* ===========================
-   FOOTER
-   =========================== */
+/*FOOTER*/
 .site-footer {
     border-top: 1px solid rgba(30, 64, 175, 0.7);
     background: rgba(15, 23, 42, 0.95);
@@ -630,13 +610,8 @@ code {
     color: var(--text-muted);
 }
 
-/* ===========================
-   FORMS & GENERIC SECTIONS
-   (for predict.html / about.html)
-   =========================== */
-
-/* These generic styles ensure the other pages (predict, about)
-   still look decent, even dacă nu folosesc layout-ul de landing. */
+/*FORMS & GENERIC SECTIONS
+   (for predict.html / about.html)*/
 
 body:not(.page-home) {
     max-width: 900px;
@@ -722,7 +697,7 @@ body:not(.page-home) footer {
     color: var(--text-muted);
 
 
-/* === RESULT CARD === */
+/*RESULT CARD*/
 .result-card {
     background: rgba(15, 23, 42, 0.9);
     border: 1px solid rgba(148, 163, 184, 0.5);
@@ -779,8 +754,5 @@ body:not(.page-home) footer {
 .js-risk-low { color: #4ade80; }
 .js-risk-medium { color: #facc15; }
 .js-risk-high { color: #f87171; }
-
-
-
 
 }

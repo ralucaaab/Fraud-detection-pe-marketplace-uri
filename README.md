@@ -1,10 +1,10 @@
 # Fraud-detection-pe-marketplace-uri
 proiect tw - Fraud detection pe marketplace-uri
-🛡️ Detectarea Fraudei pe Marketplace-uri
+Detectarea Fraudei pe Marketplace-uri
 
 Proiect TW · Machine Learning · Flask API · HTML/CSS/JavaScript
 
-📌 Prezentare generală
+Prezentare generală
 
 Acest proiect simulează un sistem de detectare a fraudei pentru tranzacții efectuate pe un marketplace online.
 Modelul folosește Machine Learning pentru a estima probabilitatea ca o tranzacție să fie frauduloasă, pe baza unor atribute precum:
@@ -39,7 +39,7 @@ Risc ML (server-side) – bazat pe modelul Random Forest
 
 Risc euristic JS (client-side) – bazat pe reguli simple
 
-🧠 Modelul de Machine Learning
+Modelul de Machine Learning
 
 Algoritm: Random Forest Classifier
 
@@ -51,7 +51,7 @@ Set de date: artificial, generat pentru tranzacții de marketplace
 
 Encoding: One-hot encoding pentru variabilele categorice
 
-📊 Performanță model:
+Performanță model:
 
 Acuratețe: ~95%
 
@@ -82,11 +82,11 @@ Fraud-detection-pe-marketplace-uri/
     └── js/script.js         → logica JS (fetch + euristică + istoric)
 
 
-🐍 Configurarea backend-ului (Flask + mediu virtual)
+Configurarea backend-ului (Flask + mediu virtual)
 
 Backend-ul rulează într-un mediu virtual Python.
 
-🔍 De ce folosim un mediu virtual?
+De ce folosim un mediu virtual?
 
 izolează pachetele necesare proiectului
 
@@ -96,7 +96,7 @@ permite reproducerea exactă pe orice calculator
 
 e standardul profesional pentru proiecte cu Python
 
-▶️ Pași pentru rulare backend
+Pași pentru rulare backend
 
 1) Intră în folderul backend:
 cd backend
@@ -116,10 +116,10 @@ python app.py
 Dacă rularea a fost realizată corect, vei vedea:
 Running on http://127.0.0.1:5000
 
-🌐 Rularea frontend-ului
+Rularea frontend-ului
 Frontend-ul este complet static – NU are nevoie de server.
 
-▶️ Pași:
+▶Pași:
 1) Deschide manual în browser:
 frontend/index.html
 
@@ -128,7 +128,7 @@ http://127.0.0.1:5000/predict
 
 (Asigură-te că backend-ul rulează înainte de a testa formularul)
 
-🖥️ Funcționalități JavaScript (Client-Side)
+Funcționalități JavaScript (Client-Side)
 
 Proiectul include funcționalități suplimentare în partea de JavaScript, pentru a demonstra logică independentă de backend.
 
@@ -148,7 +148,7 @@ nivelul de risc
 
 Istoricul rămâne vizibil pentru toată sesiunea curentă.
 
-✔ 2. Analiză euristică (Heuristic JS Risk)
+2. Analiză euristică (Heuristic JS Risk)
 
 Pe lângă predicția ML, aplicația calculează un scor de risc secundar, direct în browser.
 Regulile sunt intuitive:
@@ -186,7 +186,7 @@ Format responsiv
 
 Afișaj instant după submit
 
-🎨 Design-ul interfeței
+Design-ul interfeței
 
 Layout modern și minimalist
 
@@ -198,7 +198,7 @@ Stil premium pentru predicție și istoric
 
 Structură responsivă și ușor de citit
 
-🧪 Cum funcționează aplicația (fluxul utilizatorului)
+Cum funcționează aplicația (fluxul utilizatorului)
 
 Utilizatorul accesează predict.html
 
@@ -220,21 +220,12 @@ Nivelul de risc JS (euristic)
 
 Tranzacția este adăugată în istoricul vizibil
 
-📷 Capturi de ecran
-
-(Se pot adăuga aici imagini din aplicație)
-
-Exemplu:
-![Home](screenshots/home.png)
-![Form](screenshots/form.png)
-![Result](screenshots/result.png)
-
-🤝 Autori
+Autori
 
 Georgescu Teodor Mihai – Frontend, JavaScript, UI design, integrare
 Gutu Raluca Andreea – Model ML, backend Flask, dataset
 
-🏁 Concluzie
+Concluzie
 
 Acest proiect demonstrează integrarea completă dintre:
 
